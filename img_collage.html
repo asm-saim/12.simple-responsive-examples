@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collage</title>
+    <style>
+        .all {
+            height: 400px;
+            display: flex;
+            gap: 5px;
+            margin-bottom: 5px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+
+
+        }
+
+        .part-2,
+        .part-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+       
+        }
+        .part-2 img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .second-third-part {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 5px;
+            height: 400px;
+        
+        }
+
+        .second-third-part img {
+           flex: 1;
+           height: 0;
+           object-fit: cover;
+          
+        }
+
+        .lion {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="allIMG">
+        <div class="all part-1">
+            <img src="images/A.jpg" alt="">
+        </div>
+        <div class="all part-2">
+            <img src="images/B.jpg" alt="">
+            <img src="images/C.jpg" alt="">
+            <div class="second-third-part">
+                <img src="images/D.jpg" alt="">
+                <img src="images/E.jpg" alt="">
+            </div>
+
+        </div>
+        <div class="all part-3">
+            <img src="images/F.jpg" alt="">
+            <div class="lion">
+                <img src="images/G.jpg" alt="">
+                <img src="images/G.jpg" alt="">
+                <img src="images/G.jpg" alt="">
+                <img src="images/G.jpg" alt="">
+            </div>
+            <img src="images/H.jpg" alt="">
+        </div>
+    </section>
+</body>
+
+</html>
